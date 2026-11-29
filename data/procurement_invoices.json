@@ -1,0 +1,5717 @@
+{
+  "datasetTitle": "Enterprise Purchasing Requisitions & Accounts Payable Invoice Ledger",
+  "totalInvoices": 160,
+  "aggregateSpendUsd": 11754056.11,
+  "uniqueVendorsCount": 8,
+  "invoices": [
+    {
+      "invoiceId": "INV-PROCUR-8000",
+      "purchaseOrderNumber": "PO-2026-1000",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-01-15",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-02-14",
+      "subtotalUsd": 16367.66,
+      "taxUsd": 1350.33,
+      "totalAmountUsd": 17717.99,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 798.85,
+          "amountUsd": 6390.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 18,
+          "unitRateUsd": 554.27,
+          "amountUsd": 9976.86
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8001",
+      "purchaseOrderNumber": "PO-2026-1001",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-01-17",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-03-03",
+      "subtotalUsd": 19342.8,
+      "taxUsd": 1595.78,
+      "totalAmountUsd": 20938.58,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 18,
+          "unitRateUsd": 1074.6,
+          "amountUsd": 19342.8
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8002",
+      "purchaseOrderNumber": "PO-2026-1002",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-01-19",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-02-18",
+      "subtotalUsd": 56457.52,
+      "taxUsd": 4657.75,
+      "totalAmountUsd": 61115.27,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 14,
+          "unitRateUsd": 1732.16,
+          "amountUsd": 24250.24
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 7,
+          "unitRateUsd": 4601.04,
+          "amountUsd": 32207.28
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8003",
+      "purchaseOrderNumber": "PO-2026-1003",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-01-21",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-02-20",
+      "subtotalUsd": 75403.27,
+      "taxUsd": 6220.77,
+      "totalAmountUsd": 81624.04,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 20,
+          "unitRateUsd": 1380.02,
+          "amountUsd": 27600.4
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 15,
+          "unitRateUsd": 2643.46,
+          "amountUsd": 39651.9
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 2716.99,
+          "amountUsd": 8150.97
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8004",
+      "purchaseOrderNumber": "PO-2026-1004",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-01-23",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-03-09",
+      "subtotalUsd": 29958.16,
+      "taxUsd": 2471.55,
+      "totalAmountUsd": 32429.71,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 3744.77,
+          "amountUsd": 29958.16
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8005",
+      "purchaseOrderNumber": "PO-2026-1005",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-01-25",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-02-24",
+      "subtotalUsd": 103071.81,
+      "taxUsd": 8503.42,
+      "totalAmountUsd": 111575.23,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 906.34,
+          "amountUsd": 10876.08
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 7,
+          "unitRateUsd": 3266.31,
+          "amountUsd": 22864.17
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 20,
+          "unitRateUsd": 3102.65,
+          "amountUsd": 62053.0
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 8,
+          "unitRateUsd": 909.82,
+          "amountUsd": 7278.56
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8006",
+      "purchaseOrderNumber": "PO-2026-1006",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-01-27",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-02-26",
+      "subtotalUsd": 11906.94,
+      "taxUsd": 982.32,
+      "totalAmountUsd": 12889.26,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 2,
+          "unitRateUsd": 3893.46,
+          "amountUsd": 7786.92
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 9,
+          "unitRateUsd": 457.78,
+          "amountUsd": 4120.02
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8007",
+      "purchaseOrderNumber": "PO-2026-1007",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-01-29",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-03-15",
+      "subtotalUsd": 111878.33,
+      "taxUsd": 9229.96,
+      "totalAmountUsd": 121108.29,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 15,
+          "unitRateUsd": 814.35,
+          "amountUsd": 12215.25
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 3614.2,
+          "amountUsd": 28913.6
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 9,
+          "unitRateUsd": 3623.61,
+          "amountUsd": 32612.49
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 19,
+          "unitRateUsd": 2007.21,
+          "amountUsd": 38136.99
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8008",
+      "purchaseOrderNumber": "PO-2026-1008",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-01-31",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-02-15",
+      "subtotalUsd": 3442.84,
+      "taxUsd": 284.03,
+      "totalAmountUsd": 3726.87,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 4,
+          "unitRateUsd": 860.71,
+          "amountUsd": 3442.84
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8009",
+      "purchaseOrderNumber": "PO-2026-1009",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-02-02",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-04",
+      "subtotalUsd": 184424.41,
+      "taxUsd": 15215.01,
+      "totalAmountUsd": 199639.42,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 20,
+          "unitRateUsd": 4781.96,
+          "amountUsd": 95639.2
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 4665.51,
+          "amountUsd": 41989.59
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 4,
+          "unitRateUsd": 3319.95,
+          "amountUsd": 13279.8
+        },
+        {
+          "lineNumber": 4,
+          "description": "Observability & APM Provisioning Tier #3",
+          "quantity": 9,
+          "unitRateUsd": 3723.98,
+          "amountUsd": 33515.82
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8010",
+      "purchaseOrderNumber": "PO-2026-1010",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-02-04",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-04-05",
+      "subtotalUsd": 42023.52,
+      "taxUsd": 3466.94,
+      "totalAmountUsd": 45490.46,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 4669.28,
+          "amountUsd": 42023.52
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8011",
+      "purchaseOrderNumber": "PO-2026-1011",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-02-06",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-08",
+      "subtotalUsd": 91951.36,
+      "taxUsd": 7585.99,
+      "totalAmountUsd": 99537.35,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 5,
+          "unitRateUsd": 1888.7,
+          "amountUsd": 9443.5
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 18,
+          "unitRateUsd": 4583.77,
+          "amountUsd": 82507.86
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8012",
+      "purchaseOrderNumber": "PO-2026-1012",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-02-08",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-02-23",
+      "subtotalUsd": 50832.72,
+      "taxUsd": 4193.7,
+      "totalAmountUsd": 55026.42,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 4236.06,
+          "amountUsd": 50832.72
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8013",
+      "purchaseOrderNumber": "PO-2026-1013",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-02-10",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-12",
+      "subtotalUsd": 76700.91,
+      "taxUsd": 6327.83,
+      "totalAmountUsd": 83028.74,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 4697.63,
+          "amountUsd": 14092.89
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 5,
+          "unitRateUsd": 747.02,
+          "amountUsd": 3735.1
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 18,
+          "unitRateUsd": 917.84,
+          "amountUsd": 16521.12
+        },
+        {
+          "lineNumber": 4,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 20,
+          "unitRateUsd": 2117.59,
+          "amountUsd": 42351.8
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8014",
+      "purchaseOrderNumber": "PO-2026-1014",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-02-12",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-14",
+      "subtotalUsd": 72935.1,
+      "taxUsd": 6017.15,
+      "totalAmountUsd": 78952.25,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 15,
+          "unitRateUsd": 4333.21,
+          "amountUsd": 64998.15
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 4,
+          "unitRateUsd": 1302.76,
+          "amountUsd": 5211.04
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 11,
+          "unitRateUsd": 247.81,
+          "amountUsd": 2725.91
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8015",
+      "purchaseOrderNumber": "PO-2026-1015",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-02-14",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-16",
+      "subtotalUsd": 3707.28,
+      "taxUsd": 305.85,
+      "totalAmountUsd": 4013.13,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 463.41,
+          "amountUsd": 3707.28
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8016",
+      "purchaseOrderNumber": "PO-2026-1016",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-02-16",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-04-02",
+      "subtotalUsd": 102873.02,
+      "taxUsd": 8487.02,
+      "totalAmountUsd": 111360.04,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 7,
+          "unitRateUsd": 2657.44,
+          "amountUsd": 18602.08
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 19,
+          "unitRateUsd": 2347.92,
+          "amountUsd": 44610.48
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 14,
+          "unitRateUsd": 1035.41,
+          "amountUsd": 14495.74
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 14,
+          "unitRateUsd": 1797.48,
+          "amountUsd": 25164.72
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8017",
+      "purchaseOrderNumber": "PO-2026-1017",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-02-18",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-20",
+      "subtotalUsd": 83666.21,
+      "taxUsd": 6902.46,
+      "totalAmountUsd": 90568.67,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 11,
+          "unitRateUsd": 3872.76,
+          "amountUsd": 42600.36
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 1040.89,
+          "amountUsd": 8327.12
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 15,
+          "unitRateUsd": 801.85,
+          "amountUsd": 12027.75
+        },
+        {
+          "lineNumber": 4,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 2301.22,
+          "amountUsd": 20710.98
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8018",
+      "purchaseOrderNumber": "PO-2026-1018",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-02-20",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-22",
+      "subtotalUsd": 13372.83,
+      "taxUsd": 1103.26,
+      "totalAmountUsd": 14476.09,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 3,
+          "unitRateUsd": 4457.61,
+          "amountUsd": 13372.83
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8019",
+      "purchaseOrderNumber": "PO-2026-1019",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-02-22",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-03-09",
+      "subtotalUsd": 54899.35,
+      "taxUsd": 4529.2,
+      "totalAmountUsd": 59428.55,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #1",
+          "quantity": 2,
+          "unitRateUsd": 915.56,
+          "amountUsd": 1831.12
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 13,
+          "unitRateUsd": 1383.19,
+          "amountUsd": 17981.47
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 10,
+          "unitRateUsd": 2116.98,
+          "amountUsd": 21169.8
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 16,
+          "unitRateUsd": 869.81,
+          "amountUsd": 13916.96
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8020",
+      "purchaseOrderNumber": "PO-2026-1020",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-02-24",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-26",
+      "subtotalUsd": 5732.86,
+      "taxUsd": 472.96,
+      "totalAmountUsd": 6205.82,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 2866.43,
+          "amountUsd": 5732.86
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8021",
+      "purchaseOrderNumber": "PO-2026-1021",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-02-26",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-28",
+      "subtotalUsd": 2811.72,
+      "taxUsd": 231.97,
+      "totalAmountUsd": 3043.69,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 6,
+          "unitRateUsd": 468.62,
+          "amountUsd": 2811.72
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8022",
+      "purchaseOrderNumber": "PO-2026-1022",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-02-28",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-03-30",
+      "subtotalUsd": 61673.89,
+      "taxUsd": 5088.1,
+      "totalAmountUsd": 66761.99,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 19,
+          "unitRateUsd": 2914.51,
+          "amountUsd": 55375.69
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 2099.4,
+          "amountUsd": 6298.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8023",
+      "purchaseOrderNumber": "PO-2026-1023",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-03-02",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-04-01",
+      "subtotalUsd": 36122.81,
+      "taxUsd": 2980.13,
+      "totalAmountUsd": 39102.94,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 8,
+          "unitRateUsd": 1385.11,
+          "amountUsd": 11080.88
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 2276.09,
+          "amountUsd": 22760.9
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 1,
+          "unitRateUsd": 2281.03,
+          "amountUsd": 2281.03
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8024",
+      "purchaseOrderNumber": "PO-2026-1024",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-03-04",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-04-18",
+      "subtotalUsd": 97798.35,
+      "taxUsd": 8068.36,
+      "totalAmountUsd": 105866.71,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 4489.66,
+          "amountUsd": 22448.3
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 8,
+          "unitRateUsd": 1868.3,
+          "amountUsd": 14946.4
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 4026.91,
+          "amountUsd": 60403.65
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8025",
+      "purchaseOrderNumber": "PO-2026-1025",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-03-06",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-04-05",
+      "subtotalUsd": 21891.6,
+      "taxUsd": 1806.06,
+      "totalAmountUsd": 23697.66,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 686.74,
+          "amountUsd": 6180.66
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 18,
+          "unitRateUsd": 872.83,
+          "amountUsd": 15710.94
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8026",
+      "purchaseOrderNumber": "PO-2026-1026",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-03-08",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-04-22",
+      "subtotalUsd": 56981.77,
+      "taxUsd": 4701.0,
+      "totalAmountUsd": 61682.77,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 4359.81,
+          "amountUsd": 39238.29
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #3",
+          "quantity": 3,
+          "unitRateUsd": 3099.42,
+          "amountUsd": 9298.26
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 2,
+          "unitRateUsd": 166.49,
+          "amountUsd": 332.98
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 9,
+          "unitRateUsd": 901.36,
+          "amountUsd": 8112.24
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8027",
+      "purchaseOrderNumber": "PO-2026-1027",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-03-10",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-04-09",
+      "subtotalUsd": 13434.95,
+      "taxUsd": 1108.38,
+      "totalAmountUsd": 14543.33,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 5,
+          "unitRateUsd": 2686.99,
+          "amountUsd": 13434.95
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8028",
+      "purchaseOrderNumber": "PO-2026-1028",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-03-12",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-04-11",
+      "subtotalUsd": 18456.3,
+      "taxUsd": 1522.64,
+      "totalAmountUsd": 19978.94,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 1845.63,
+          "amountUsd": 18456.3
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8029",
+      "purchaseOrderNumber": "PO-2026-1029",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-03-14",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-04-28",
+      "subtotalUsd": 177539.7,
+      "taxUsd": 14647.03,
+      "totalAmountUsd": 192186.73,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 18,
+          "unitRateUsd": 4261.23,
+          "amountUsd": 76702.14
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 20,
+          "unitRateUsd": 3635.07,
+          "amountUsd": 72701.4
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 6,
+          "unitRateUsd": 4689.36,
+          "amountUsd": 28136.16
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8030",
+      "purchaseOrderNumber": "PO-2026-1030",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-03-16",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-05-15",
+      "subtotalUsd": 93251.5,
+      "taxUsd": 7693.25,
+      "totalAmountUsd": 100944.75,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 1390.65,
+          "amountUsd": 11125.2
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 13,
+          "unitRateUsd": 4205.58,
+          "amountUsd": 54672.54
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 8,
+          "unitRateUsd": 1078.01,
+          "amountUsd": 8624.08
+        },
+        {
+          "lineNumber": 4,
+          "description": "Enterprise Hardware Provisioning Tier #2",
+          "quantity": 12,
+          "unitRateUsd": 1569.14,
+          "amountUsd": 18829.68
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8031",
+      "purchaseOrderNumber": "PO-2026-1031",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-03-18",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-04-17",
+      "subtotalUsd": 81950.07,
+      "taxUsd": 6760.88,
+      "totalAmountUsd": 88710.95,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 3,
+          "unitRateUsd": 4646.03,
+          "amountUsd": 13938.09
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 12,
+          "unitRateUsd": 3132.89,
+          "amountUsd": 37594.68
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 18,
+          "unitRateUsd": 1689.85,
+          "amountUsd": 30417.3
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8032",
+      "purchaseOrderNumber": "PO-2026-1032",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-03-20",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-05-19",
+      "subtotalUsd": 85325.08,
+      "taxUsd": 7039.32,
+      "totalAmountUsd": 92364.4,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 2,
+          "unitRateUsd": 654.07,
+          "amountUsd": 1308.14
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 3537.73,
+          "amountUsd": 42452.76
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 14,
+          "unitRateUsd": 2968.87,
+          "amountUsd": 41564.18
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8033",
+      "purchaseOrderNumber": "PO-2026-1033",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-03-22",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-04-21",
+      "subtotalUsd": 74078.61,
+      "taxUsd": 6111.49,
+      "totalAmountUsd": 80190.1,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 1,
+          "unitRateUsd": 2567.63,
+          "amountUsd": 2567.63
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 7,
+          "unitRateUsd": 1843.63,
+          "amountUsd": 12905.41
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 11,
+          "unitRateUsd": 3047.67,
+          "amountUsd": 33524.37
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 10,
+          "unitRateUsd": 2508.12,
+          "amountUsd": 25081.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8034",
+      "purchaseOrderNumber": "PO-2026-1034",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-03-24",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-05-23",
+      "subtotalUsd": 182576.95,
+      "taxUsd": 15062.6,
+      "totalAmountUsd": 197639.55,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #2",
+          "quantity": 13,
+          "unitRateUsd": 3299.53,
+          "amountUsd": 42893.89
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 20,
+          "unitRateUsd": 2796.34,
+          "amountUsd": 55926.8
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 18,
+          "unitRateUsd": 4026.82,
+          "amountUsd": 72482.76
+        },
+        {
+          "lineNumber": 4,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 10,
+          "unitRateUsd": 1127.35,
+          "amountUsd": 11273.5
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8035",
+      "purchaseOrderNumber": "PO-2026-1035",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-03-26",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-04-10",
+      "subtotalUsd": 40470.1,
+      "taxUsd": 3338.78,
+      "totalAmountUsd": 43808.88,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 7,
+          "unitRateUsd": 2526.96,
+          "amountUsd": 17688.72
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 1469.61,
+          "amountUsd": 4408.83
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 11,
+          "unitRateUsd": 584.25,
+          "amountUsd": 6426.75
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 10,
+          "unitRateUsd": 1194.58,
+          "amountUsd": 11945.8
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8036",
+      "purchaseOrderNumber": "PO-2026-1036",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-03-28",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-05-12",
+      "subtotalUsd": 31157.25,
+      "taxUsd": 2570.47,
+      "totalAmountUsd": 33727.72,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 15,
+          "unitRateUsd": 2077.15,
+          "amountUsd": 31157.25
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8037",
+      "purchaseOrderNumber": "PO-2026-1037",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-03-30",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-04-14",
+      "subtotalUsd": 31081.95,
+      "taxUsd": 2564.26,
+      "totalAmountUsd": 33646.21,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 3200.67,
+          "amountUsd": 16003.35
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 4,
+          "unitRateUsd": 3769.65,
+          "amountUsd": 15078.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8038",
+      "purchaseOrderNumber": "PO-2026-1038",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-04-01",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-01",
+      "subtotalUsd": 89733.1,
+      "taxUsd": 7402.98,
+      "totalAmountUsd": 97136.08,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 4,
+          "unitRateUsd": 2272.55,
+          "amountUsd": 9090.2
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 17,
+          "unitRateUsd": 4743.7,
+          "amountUsd": 80642.9
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8039",
+      "purchaseOrderNumber": "PO-2026-1039",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-04-03",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-03",
+      "subtotalUsd": 124405.95,
+      "taxUsd": 10263.49,
+      "totalAmountUsd": 134669.44,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 6,
+          "unitRateUsd": 3608.0,
+          "amountUsd": 21648.0
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #2",
+          "quantity": 15,
+          "unitRateUsd": 1355.24,
+          "amountUsd": 20328.6
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 9,
+          "unitRateUsd": 3711.03,
+          "amountUsd": 33399.27
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 16,
+          "unitRateUsd": 3064.38,
+          "amountUsd": 49030.08
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8040",
+      "purchaseOrderNumber": "PO-2026-1040",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-04-05",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-05-20",
+      "subtotalUsd": 68759.32,
+      "taxUsd": 5672.64,
+      "totalAmountUsd": 74431.96,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 11,
+          "unitRateUsd": 4302.57,
+          "amountUsd": 47328.27
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 5,
+          "unitRateUsd": 851.36,
+          "amountUsd": 4256.8
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 3434.85,
+          "amountUsd": 17174.25
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8041",
+      "purchaseOrderNumber": "PO-2026-1041",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-07",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-04-22",
+      "subtotalUsd": 28160.58,
+      "taxUsd": 2323.25,
+      "totalAmountUsd": 30483.83,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 7,
+          "unitRateUsd": 4022.94,
+          "amountUsd": 28160.58
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8042",
+      "purchaseOrderNumber": "PO-2026-1042",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-09",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-09",
+      "subtotalUsd": 18462.6,
+      "taxUsd": 1523.16,
+      "totalAmountUsd": 19985.76,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 12,
+          "unitRateUsd": 1538.55,
+          "amountUsd": 18462.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8043",
+      "purchaseOrderNumber": "PO-2026-1043",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-11",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-05-26",
+      "subtotalUsd": 41858.76,
+      "taxUsd": 3453.35,
+      "totalAmountUsd": 45312.11,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 2176.64,
+          "amountUsd": 19589.76
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 13,
+          "unitRateUsd": 1713.0,
+          "amountUsd": 22269.0
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8044",
+      "purchaseOrderNumber": "PO-2026-1044",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-04-13",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-06-12",
+      "subtotalUsd": 37729.9,
+      "taxUsd": 3112.72,
+      "totalAmountUsd": 40842.62,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 13,
+          "unitRateUsd": 2902.3,
+          "amountUsd": 37729.9
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8045",
+      "purchaseOrderNumber": "PO-2026-1045",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-15",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-06-14",
+      "subtotalUsd": 18569.91,
+      "taxUsd": 1532.02,
+      "totalAmountUsd": 20101.93,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 2,
+          "unitRateUsd": 1359.73,
+          "amountUsd": 2719.46
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 7,
+          "unitRateUsd": 2264.35,
+          "amountUsd": 15850.45
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8046",
+      "purchaseOrderNumber": "PO-2026-1046",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-17",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-17",
+      "subtotalUsd": 41995.29,
+      "taxUsd": 3464.61,
+      "totalAmountUsd": 45459.9,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 2336.93,
+          "amountUsd": 7010.79
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 2,
+          "unitRateUsd": 4799.57,
+          "amountUsd": 9599.14
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 3173.17,
+          "amountUsd": 25385.36
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8047",
+      "purchaseOrderNumber": "PO-2026-1047",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-04-19",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-06-03",
+      "subtotalUsd": 92479.77,
+      "taxUsd": 7629.58,
+      "totalAmountUsd": 100109.35,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 736.93,
+          "amountUsd": 5895.44
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 19,
+          "unitRateUsd": 4557.07,
+          "amountUsd": 86584.33
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8048",
+      "purchaseOrderNumber": "PO-2026-1048",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-04-21",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-06-20",
+      "subtotalUsd": 27815.7,
+      "taxUsd": 2294.8,
+      "totalAmountUsd": 30110.5,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 6,
+          "unitRateUsd": 4635.95,
+          "amountUsd": 27815.7
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8049",
+      "purchaseOrderNumber": "PO-2026-1049",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-23",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-23",
+      "subtotalUsd": 22277.58,
+      "taxUsd": 1837.9,
+      "totalAmountUsd": 24115.48,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #2",
+          "quantity": 3,
+          "unitRateUsd": 2903.26,
+          "amountUsd": 8709.78
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 4,
+          "unitRateUsd": 3391.95,
+          "amountUsd": 13567.8
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8050",
+      "purchaseOrderNumber": "PO-2026-1050",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-04-25",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-25",
+      "subtotalUsd": 69996.7,
+      "taxUsd": 5774.73,
+      "totalAmountUsd": 75771.43,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 470.65,
+          "amountUsd": 5647.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 1,
+          "unitRateUsd": 4100.53,
+          "amountUsd": 4100.53
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 4,
+          "unitRateUsd": 2165.88,
+          "amountUsd": 8663.52
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 15,
+          "unitRateUsd": 3438.99,
+          "amountUsd": 51584.85
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8051",
+      "purchaseOrderNumber": "PO-2026-1051",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-27",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-05-12",
+      "subtotalUsd": 125163.1,
+      "taxUsd": 10325.96,
+      "totalAmountUsd": 135489.06,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 19,
+          "unitRateUsd": 1398.04,
+          "amountUsd": 26562.76
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 3,
+          "unitRateUsd": 1447.02,
+          "amountUsd": 4341.06
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 3639.71,
+          "amountUsd": 29117.68
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 20,
+          "unitRateUsd": 3257.08,
+          "amountUsd": 65141.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8052",
+      "purchaseOrderNumber": "PO-2026-1052",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-04-29",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-06-28",
+      "subtotalUsd": 84510.45,
+      "taxUsd": 6972.11,
+      "totalAmountUsd": 91482.56,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 3859.92,
+          "amountUsd": 46319.04
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 9,
+          "unitRateUsd": 4243.49,
+          "amountUsd": 38191.41
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8053",
+      "purchaseOrderNumber": "PO-2026-1053",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-05-01",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-05-31",
+      "subtotalUsd": 163521.62,
+      "taxUsd": 13490.53,
+      "totalAmountUsd": 177012.15,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 16,
+          "unitRateUsd": 2731.57,
+          "amountUsd": 43705.12
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 16,
+          "unitRateUsd": 3153.45,
+          "amountUsd": 50455.2
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 15,
+          "unitRateUsd": 3837.14,
+          "amountUsd": 57557.1
+        },
+        {
+          "lineNumber": 4,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 10,
+          "unitRateUsd": 1180.42,
+          "amountUsd": 11804.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8054",
+      "purchaseOrderNumber": "PO-2026-1054",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-05-03",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-05-18",
+      "subtotalUsd": 100808.08,
+      "taxUsd": 8316.67,
+      "totalAmountUsd": 109124.75,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 14,
+          "unitRateUsd": 4784.34,
+          "amountUsd": 66980.76
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 11,
+          "unitRateUsd": 1785.92,
+          "amountUsd": 19645.12
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 1575.8,
+          "amountUsd": 14182.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8055",
+      "purchaseOrderNumber": "PO-2026-1055",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-05-05",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-04",
+      "subtotalUsd": 39767.21,
+      "taxUsd": 3280.79,
+      "totalAmountUsd": 43048.0,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 7,
+          "unitRateUsd": 1156.19,
+          "amountUsd": 8093.33
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 9,
+          "unitRateUsd": 3519.32,
+          "amountUsd": 31673.88
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8056",
+      "purchaseOrderNumber": "PO-2026-1056",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-05-07",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-06-21",
+      "subtotalUsd": 25107.78,
+      "taxUsd": 2071.39,
+      "totalAmountUsd": 27179.17,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 12,
+          "unitRateUsd": 984.4,
+          "amountUsd": 11812.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 18,
+          "unitRateUsd": 738.61,
+          "amountUsd": 13294.98
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8057",
+      "purchaseOrderNumber": "PO-2026-1057",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-05-09",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-07-08",
+      "subtotalUsd": 2819.4,
+      "taxUsd": 232.6,
+      "totalAmountUsd": 3052.0,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 1,
+          "unitRateUsd": 2819.4,
+          "amountUsd": 2819.4
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8058",
+      "purchaseOrderNumber": "PO-2026-1058",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-05-11",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-07-10",
+      "subtotalUsd": 44275.28,
+      "taxUsd": 3652.71,
+      "totalAmountUsd": 47927.99,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 16,
+          "unitRateUsd": 680.51,
+          "amountUsd": 10888.16
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 13,
+          "unitRateUsd": 2436.62,
+          "amountUsd": 31676.06
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 855.53,
+          "amountUsd": 1711.06
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8059",
+      "purchaseOrderNumber": "PO-2026-1059",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-05-13",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-06-27",
+      "subtotalUsd": 244433.16,
+      "taxUsd": 20165.74,
+      "totalAmountUsd": 264598.9,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 20,
+          "unitRateUsd": 2921.99,
+          "amountUsd": 58439.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 8,
+          "unitRateUsd": 3756.97,
+          "amountUsd": 30055.76
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 4374.55,
+          "amountUsd": 65618.25
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #3",
+          "quantity": 19,
+          "unitRateUsd": 4753.65,
+          "amountUsd": 90319.35
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8060",
+      "purchaseOrderNumber": "PO-2026-1060",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-05-15",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-14",
+      "subtotalUsd": 36654.75,
+      "taxUsd": 3024.02,
+      "totalAmountUsd": 39678.77,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 3220.99,
+          "amountUsd": 28988.91
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 958.23,
+          "amountUsd": 7665.84
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8061",
+      "purchaseOrderNumber": "PO-2026-1061",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-05-17",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-06-01",
+      "subtotalUsd": 108511.22,
+      "taxUsd": 8952.18,
+      "totalAmountUsd": 117463.4,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 10,
+          "unitRateUsd": 301.78,
+          "amountUsd": 3017.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 10,
+          "unitRateUsd": 3418.89,
+          "amountUsd": 34188.9
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 3,
+          "unitRateUsd": 3346.34,
+          "amountUsd": 10039.02
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 19,
+          "unitRateUsd": 3224.5,
+          "amountUsd": 61265.5
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8062",
+      "purchaseOrderNumber": "PO-2026-1062",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-05-19",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-07-18",
+      "subtotalUsd": 73934.96,
+      "taxUsd": 6099.63,
+      "totalAmountUsd": 80034.59,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 3,
+          "unitRateUsd": 427.32,
+          "amountUsd": 1281.96
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 20,
+          "unitRateUsd": 3632.65,
+          "amountUsd": 72653.0
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8063",
+      "purchaseOrderNumber": "PO-2026-1063",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-05-21",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-20",
+      "subtotalUsd": 109672.42,
+      "taxUsd": 9047.97,
+      "totalAmountUsd": 118720.39,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 13,
+          "unitRateUsd": 4533.44,
+          "amountUsd": 58934.72
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 18,
+          "unitRateUsd": 2446.15,
+          "amountUsd": 44030.7
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 20,
+          "unitRateUsd": 335.35,
+          "amountUsd": 6707.0
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8064",
+      "purchaseOrderNumber": "PO-2026-1064",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-05-23",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-22",
+      "subtotalUsd": 80188.23,
+      "taxUsd": 6615.53,
+      "totalAmountUsd": 86803.76,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 19,
+          "unitRateUsd": 2880.12,
+          "amountUsd": 54722.28
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 2829.55,
+          "amountUsd": 25465.95
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8065",
+      "purchaseOrderNumber": "PO-2026-1065",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-05-25",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-24",
+      "subtotalUsd": 162895.56,
+      "taxUsd": 13438.88,
+      "totalAmountUsd": 176334.44,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 16,
+          "unitRateUsd": 4656.11,
+          "amountUsd": 74497.76
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 2048.82,
+          "amountUsd": 24585.84
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 4,
+          "unitRateUsd": 4138.46,
+          "amountUsd": 16553.84
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 14,
+          "unitRateUsd": 3375.58,
+          "amountUsd": 47258.12
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8066",
+      "purchaseOrderNumber": "PO-2026-1066",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-05-27",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-26",
+      "subtotalUsd": 14560.15,
+      "taxUsd": 1201.21,
+      "totalAmountUsd": 15761.36,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 11,
+          "unitRateUsd": 1323.65,
+          "amountUsd": 14560.15
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8067",
+      "purchaseOrderNumber": "PO-2026-1067",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-05-29",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-28",
+      "subtotalUsd": 121765.93,
+      "taxUsd": 10045.69,
+      "totalAmountUsd": 131811.62,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 14,
+          "unitRateUsd": 402.05,
+          "amountUsd": 5628.7
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 12,
+          "unitRateUsd": 3045.25,
+          "amountUsd": 36543.0
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 15,
+          "unitRateUsd": 3683.96,
+          "amountUsd": 55259.4
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 9,
+          "unitRateUsd": 2703.87,
+          "amountUsd": 24334.83
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8068",
+      "purchaseOrderNumber": "PO-2026-1068",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-05-31",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-06-30",
+      "subtotalUsd": 46418.82,
+      "taxUsd": 3829.55,
+      "totalAmountUsd": 50248.37,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 6,
+          "unitRateUsd": 1594.99,
+          "amountUsd": 9569.94
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 18,
+          "unitRateUsd": 2047.16,
+          "amountUsd": 36848.88
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8069",
+      "purchaseOrderNumber": "PO-2026-1069",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-06-02",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-06-17",
+      "subtotalUsd": 130102.16,
+      "taxUsd": 10733.43,
+      "totalAmountUsd": 140835.59,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 16,
+          "unitRateUsd": 4486.84,
+          "amountUsd": 71789.44
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 17,
+          "unitRateUsd": 3430.16,
+          "amountUsd": 58312.72
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8070",
+      "purchaseOrderNumber": "PO-2026-1070",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-06-04",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-07-19",
+      "subtotalUsd": 75016.84,
+      "taxUsd": 6188.89,
+      "totalAmountUsd": 81205.73,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 13,
+          "unitRateUsd": 1036.34,
+          "amountUsd": 13472.42
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 17,
+          "unitRateUsd": 3620.26,
+          "amountUsd": 61544.42
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8071",
+      "purchaseOrderNumber": "PO-2026-1071",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-06-06",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-06",
+      "subtotalUsd": 66683.61,
+      "taxUsd": 5501.4,
+      "totalAmountUsd": 72185.01,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 1,
+          "unitRateUsd": 1465.2,
+          "amountUsd": 1465.2
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 19,
+          "unitRateUsd": 2846.64,
+          "amountUsd": 54086.16
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 5,
+          "unitRateUsd": 2226.45,
+          "amountUsd": 11132.25
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8072",
+      "purchaseOrderNumber": "PO-2026-1072",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-06-08",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-06-23",
+      "subtotalUsd": 27412.32,
+      "taxUsd": 2261.52,
+      "totalAmountUsd": 29673.84,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 8,
+          "unitRateUsd": 2808.86,
+          "amountUsd": 22470.88
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 14,
+          "unitRateUsd": 352.96,
+          "amountUsd": 4941.44
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8073",
+      "purchaseOrderNumber": "PO-2026-1073",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-06-10",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-10",
+      "subtotalUsd": 61501.35,
+      "taxUsd": 5073.86,
+      "totalAmountUsd": 66575.21,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 737.05,
+          "amountUsd": 1474.1
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 11,
+          "unitRateUsd": 4194.11,
+          "amountUsd": 46135.21
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 4,
+          "unitRateUsd": 2595.67,
+          "amountUsd": 10382.68
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 1,
+          "unitRateUsd": 3509.36,
+          "amountUsd": 3509.36
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8074",
+      "purchaseOrderNumber": "PO-2026-1074",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-06-12",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-12",
+      "subtotalUsd": 105489.64,
+      "taxUsd": 8702.9,
+      "totalAmountUsd": 114192.54,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 11,
+          "unitRateUsd": 3048.16,
+          "amountUsd": 33529.76
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 4110.71,
+          "amountUsd": 12332.13
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 13,
+          "unitRateUsd": 4586.75,
+          "amountUsd": 59627.75
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8075",
+      "purchaseOrderNumber": "PO-2026-1075",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-06-14",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-14",
+      "subtotalUsd": 57576.56,
+      "taxUsd": 4750.07,
+      "totalAmountUsd": 62326.63,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 8,
+          "unitRateUsd": 3622.46,
+          "amountUsd": 28979.68
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 4,
+          "unitRateUsd": 3685.72,
+          "amountUsd": 14742.88
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 923.6,
+          "amountUsd": 13854.0
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8076",
+      "purchaseOrderNumber": "PO-2026-1076",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-06-16",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-16",
+      "subtotalUsd": 49318.0,
+      "taxUsd": 4068.74,
+      "totalAmountUsd": 53386.74,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 12,
+          "unitRateUsd": 1893.01,
+          "amountUsd": 22716.12
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 2619.92,
+          "amountUsd": 20959.36
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 6,
+          "unitRateUsd": 940.42,
+          "amountUsd": 5642.52
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8077",
+      "purchaseOrderNumber": "PO-2026-1077",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-06-18",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-08-02",
+      "subtotalUsd": 38413.85,
+      "taxUsd": 3169.14,
+      "totalAmountUsd": 41582.99,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #3",
+          "quantity": 8,
+          "unitRateUsd": 2294.35,
+          "amountUsd": 18354.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 15,
+          "unitRateUsd": 1337.27,
+          "amountUsd": 20059.05
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8078",
+      "purchaseOrderNumber": "PO-2026-1078",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-06-20",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-20",
+      "subtotalUsd": 35892.45,
+      "taxUsd": 2961.13,
+      "totalAmountUsd": 38853.58,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 3,
+          "unitRateUsd": 2204.04,
+          "amountUsd": 6612.12
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 19,
+          "unitRateUsd": 1541.07,
+          "amountUsd": 29280.33
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8079",
+      "purchaseOrderNumber": "PO-2026-1079",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-06-22",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-22",
+      "subtotalUsd": 49108.22,
+      "taxUsd": 4051.43,
+      "totalAmountUsd": 53159.65,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 16,
+          "unitRateUsd": 645.94,
+          "amountUsd": 10335.04
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 19,
+          "unitRateUsd": 1819.16,
+          "amountUsd": 34564.04
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 10,
+          "unitRateUsd": 252.02,
+          "amountUsd": 2520.2
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 187.66,
+          "amountUsd": 1688.94
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8080",
+      "purchaseOrderNumber": "PO-2026-1080",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-06-24",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-24",
+      "subtotalUsd": 71999.88,
+      "taxUsd": 5939.99,
+      "totalAmountUsd": 77939.87,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 3110.27,
+          "amountUsd": 24882.16
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 3301.6,
+          "amountUsd": 29714.4
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 4,
+          "unitRateUsd": 4350.83,
+          "amountUsd": 17403.32
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8081",
+      "purchaseOrderNumber": "PO-2026-1081",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-06-26",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-26",
+      "subtotalUsd": 48081.07,
+      "taxUsd": 3966.69,
+      "totalAmountUsd": 52047.76,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 5,
+          "unitRateUsd": 569.12,
+          "amountUsd": 2845.6
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 11,
+          "unitRateUsd": 3625.79,
+          "amountUsd": 39883.69
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 7,
+          "unitRateUsd": 764.54,
+          "amountUsd": 5351.78
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8082",
+      "purchaseOrderNumber": "PO-2026-1082",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-06-28",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-28",
+      "subtotalUsd": 119573.48,
+      "taxUsd": 9864.81,
+      "totalAmountUsd": 129438.29,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 16,
+          "unitRateUsd": 4648.34,
+          "amountUsd": 74373.44
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 11,
+          "unitRateUsd": 3889.68,
+          "amountUsd": 42786.48
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 3,
+          "unitRateUsd": 804.52,
+          "amountUsd": 2413.56
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8083",
+      "purchaseOrderNumber": "PO-2026-1083",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-06-30",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-07-30",
+      "subtotalUsd": 79004.12,
+      "taxUsd": 6517.84,
+      "totalAmountUsd": 85521.96,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 1,
+          "unitRateUsd": 1379.73,
+          "amountUsd": 1379.73
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 1863.92,
+          "amountUsd": 27958.8
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 19,
+          "unitRateUsd": 1921.77,
+          "amountUsd": 36513.63
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 4,
+          "unitRateUsd": 3287.99,
+          "amountUsd": 13151.96
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8084",
+      "purchaseOrderNumber": "PO-2026-1084",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-07-02",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-08-16",
+      "subtotalUsd": 86271.78,
+      "taxUsd": 7117.42,
+      "totalAmountUsd": 93389.2,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 3168.96,
+          "amountUsd": 31689.6
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 360.86,
+          "amountUsd": 1804.3
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 4781.06,
+          "amountUsd": 47810.6
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 4,
+          "unitRateUsd": 1241.82,
+          "amountUsd": 4967.28
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8085",
+      "purchaseOrderNumber": "PO-2026-1085",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-07-04",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-03",
+      "subtotalUsd": 160839.33,
+      "taxUsd": 13269.24,
+      "totalAmountUsd": 174108.57,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 19,
+          "unitRateUsd": 3601.55,
+          "amountUsd": 68429.45
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 14,
+          "unitRateUsd": 3195.39,
+          "amountUsd": 44735.46
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 20,
+          "unitRateUsd": 2047.74,
+          "amountUsd": 40954.8
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 2,
+          "unitRateUsd": 3359.81,
+          "amountUsd": 6719.62
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8086",
+      "purchaseOrderNumber": "PO-2026-1086",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-07-06",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-05",
+      "subtotalUsd": 100426.32,
+      "taxUsd": 8285.17,
+      "totalAmountUsd": 108711.49,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 18,
+          "unitRateUsd": 4342.89,
+          "amountUsd": 78172.02
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 2,
+          "unitRateUsd": 2001.35,
+          "amountUsd": 4002.7
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 4,
+          "unitRateUsd": 4562.9,
+          "amountUsd": 18251.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8087",
+      "purchaseOrderNumber": "PO-2026-1087",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-07-08",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-07",
+      "subtotalUsd": 61404.2,
+      "taxUsd": 5065.85,
+      "totalAmountUsd": 66470.05,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 4748.02,
+          "amountUsd": 37984.16
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 7,
+          "unitRateUsd": 469.04,
+          "amountUsd": 3283.28
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 7,
+          "unitRateUsd": 2876.68,
+          "amountUsd": 20136.76
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8088",
+      "purchaseOrderNumber": "PO-2026-1088",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-07-10",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-09",
+      "subtotalUsd": 26205.68,
+      "taxUsd": 2161.97,
+      "totalAmountUsd": 28367.65,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 5,
+          "unitRateUsd": 2662.0,
+          "amountUsd": 13310.0
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 4,
+          "unitRateUsd": 3223.92,
+          "amountUsd": 12895.68
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8089",
+      "purchaseOrderNumber": "PO-2026-1089",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-07-12",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-08-26",
+      "subtotalUsd": 33424.55,
+      "taxUsd": 2757.53,
+      "totalAmountUsd": 36182.08,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 1,
+          "unitRateUsd": 960.24,
+          "amountUsd": 960.24
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 5,
+          "unitRateUsd": 3598.99,
+          "amountUsd": 17994.95
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 4,
+          "unitRateUsd": 3617.34,
+          "amountUsd": 14469.36
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8090",
+      "purchaseOrderNumber": "PO-2026-1090",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-07-14",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-13",
+      "subtotalUsd": 29832.0,
+      "taxUsd": 2461.14,
+      "totalAmountUsd": 32293.14,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 20,
+          "unitRateUsd": 351.65,
+          "amountUsd": 7033.0
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 2279.9,
+          "amountUsd": 22799.0
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8091",
+      "purchaseOrderNumber": "PO-2026-1091",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-07-16",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-15",
+      "subtotalUsd": 55402.72,
+      "taxUsd": 4570.72,
+      "totalAmountUsd": 59973.44,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 16,
+          "unitRateUsd": 3462.67,
+          "amountUsd": 55402.72
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8092",
+      "purchaseOrderNumber": "PO-2026-1092",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-07-18",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-17",
+      "subtotalUsd": 53507.71,
+      "taxUsd": 4414.39,
+      "totalAmountUsd": 57922.1,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 736.79,
+          "amountUsd": 2210.37
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 19,
+          "unitRateUsd": 2699.86,
+          "amountUsd": 51297.34
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8093",
+      "purchaseOrderNumber": "PO-2026-1093",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-07-20",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-08-04",
+      "subtotalUsd": 134046.62,
+      "taxUsd": 11058.85,
+      "totalAmountUsd": 145105.47,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #1",
+          "quantity": 4,
+          "unitRateUsd": 3837.9,
+          "amountUsd": 15351.6
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 18,
+          "unitRateUsd": 3501.91,
+          "amountUsd": 63034.38
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 14,
+          "unitRateUsd": 2249.73,
+          "amountUsd": 31496.22
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 14,
+          "unitRateUsd": 1726.03,
+          "amountUsd": 24164.42
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8094",
+      "purchaseOrderNumber": "PO-2026-1094",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-07-22",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-21",
+      "subtotalUsd": 30883.91,
+      "taxUsd": 2547.92,
+      "totalAmountUsd": 33431.83,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 1890.5,
+          "amountUsd": 17014.5
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 16,
+          "unitRateUsd": 462.17,
+          "amountUsd": 7394.72
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 3,
+          "unitRateUsd": 2158.23,
+          "amountUsd": 6474.69
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8095",
+      "purchaseOrderNumber": "PO-2026-1095",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-07-24",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-23",
+      "subtotalUsd": 97071.92,
+      "taxUsd": 8008.43,
+      "totalAmountUsd": 105080.35,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 12,
+          "unitRateUsd": 4212.27,
+          "amountUsd": 50547.24
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 4653.05,
+          "amountUsd": 9306.1
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 10,
+          "unitRateUsd": 1785.15,
+          "amountUsd": 17851.5
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 17,
+          "unitRateUsd": 1139.24,
+          "amountUsd": 19367.08
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8096",
+      "purchaseOrderNumber": "PO-2026-1096",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-07-26",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-25",
+      "subtotalUsd": 106075.52,
+      "taxUsd": 8751.23,
+      "totalAmountUsd": 114826.75,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 4,
+          "unitRateUsd": 3696.12,
+          "amountUsd": 14784.48
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 3903.58,
+          "amountUsd": 31228.64
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 20,
+          "unitRateUsd": 3003.12,
+          "amountUsd": 60062.4
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8097",
+      "purchaseOrderNumber": "PO-2026-1097",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-07-28",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-27",
+      "subtotalUsd": 106271.39,
+      "taxUsd": 8767.39,
+      "totalAmountUsd": 115038.78,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 10,
+          "unitRateUsd": 4435.15,
+          "amountUsd": 44351.5
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 1,
+          "unitRateUsd": 993.54,
+          "amountUsd": 993.54
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 19,
+          "unitRateUsd": 3206.65,
+          "amountUsd": 60926.35
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8098",
+      "purchaseOrderNumber": "PO-2026-1098",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-07-30",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-29",
+      "subtotalUsd": 38553.36,
+      "taxUsd": 3180.65,
+      "totalAmountUsd": 41734.01,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #3",
+          "quantity": 13,
+          "unitRateUsd": 2102.22,
+          "amountUsd": 27328.86
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #3",
+          "quantity": 6,
+          "unitRateUsd": 1870.75,
+          "amountUsd": 11224.5
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8099",
+      "purchaseOrderNumber": "PO-2026-1099",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-08-01",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-08-31",
+      "subtotalUsd": 27522.32,
+      "taxUsd": 2270.59,
+      "totalAmountUsd": 29792.91,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 20,
+          "unitRateUsd": 381.4,
+          "amountUsd": 7628.0
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 9,
+          "unitRateUsd": 2210.48,
+          "amountUsd": 19894.32
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8100",
+      "purchaseOrderNumber": "PO-2026-1100",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-08-03",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-02",
+      "subtotalUsd": 17415.65,
+      "taxUsd": 1436.79,
+      "totalAmountUsd": 18852.44,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 17,
+          "unitRateUsd": 679.25,
+          "amountUsd": 11547.25
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 4,
+          "unitRateUsd": 1467.1,
+          "amountUsd": 5868.4
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8101",
+      "purchaseOrderNumber": "PO-2026-1101",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-08-05",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-04",
+      "subtotalUsd": 69478.61,
+      "taxUsd": 5731.99,
+      "totalAmountUsd": 75210.6,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 20,
+          "unitRateUsd": 404.74,
+          "amountUsd": 8094.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 10,
+          "unitRateUsd": 4545.76,
+          "amountUsd": 45457.6
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 1495.93,
+          "amountUsd": 13463.37
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 1,
+          "unitRateUsd": 2462.84,
+          "amountUsd": 2462.84
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8102",
+      "purchaseOrderNumber": "PO-2026-1102",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-08-07",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-09-21",
+      "subtotalUsd": 40409.32,
+      "taxUsd": 3333.77,
+      "totalAmountUsd": 43743.09,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 3,
+          "unitRateUsd": 1996.38,
+          "amountUsd": 5989.14
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 14,
+          "unitRateUsd": 237.15,
+          "amountUsd": 3320.1
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 11,
+          "unitRateUsd": 2827.28,
+          "amountUsd": 31100.08
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8103",
+      "purchaseOrderNumber": "PO-2026-1103",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-08-09",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-08",
+      "subtotalUsd": 74381.16,
+      "taxUsd": 6136.45,
+      "totalAmountUsd": 80517.61,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 1,
+          "unitRateUsd": 4642.83,
+          "amountUsd": 4642.83
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 20,
+          "unitRateUsd": 2289.45,
+          "amountUsd": 45789.0
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 3,
+          "unitRateUsd": 2180.71,
+          "amountUsd": 6542.13
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 8,
+          "unitRateUsd": 2175.9,
+          "amountUsd": 17407.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8104",
+      "purchaseOrderNumber": "PO-2026-1104",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-08-11",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-10",
+      "subtotalUsd": 94108.23,
+      "taxUsd": 7763.93,
+      "totalAmountUsd": 101872.16,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 11,
+          "unitRateUsd": 3772.9,
+          "amountUsd": 41501.9
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 17,
+          "unitRateUsd": 3094.49,
+          "amountUsd": 52606.33
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8105",
+      "purchaseOrderNumber": "PO-2026-1105",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-08-13",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-12",
+      "subtotalUsd": 21030.84,
+      "taxUsd": 1735.04,
+      "totalAmountUsd": 22765.88,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 4,
+          "unitRateUsd": 830.97,
+          "amountUsd": 3323.88
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 6,
+          "unitRateUsd": 2951.16,
+          "amountUsd": 17706.96
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8106",
+      "purchaseOrderNumber": "PO-2026-1106",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-08-15",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-08-30",
+      "subtotalUsd": 162778.14,
+      "taxUsd": 13429.2,
+      "totalAmountUsd": 176207.34,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 19,
+          "unitRateUsd": 3139.91,
+          "amountUsd": 59658.29
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 11,
+          "unitRateUsd": 4168.75,
+          "amountUsd": 45856.25
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 5,
+          "unitRateUsd": 2194.9,
+          "amountUsd": 10974.5
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 3085.94,
+          "amountUsd": 46289.1
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8107",
+      "purchaseOrderNumber": "PO-2026-1107",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-08-17",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-16",
+      "subtotalUsd": 110918.4,
+      "taxUsd": 9150.77,
+      "totalAmountUsd": 120069.17,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 324.87,
+          "amountUsd": 4873.05
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 506.8,
+          "amountUsd": 5068.0
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #4",
+          "quantity": 20,
+          "unitRateUsd": 2912.47,
+          "amountUsd": 58249.4
+        },
+        {
+          "lineNumber": 4,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 15,
+          "unitRateUsd": 2848.53,
+          "amountUsd": 42727.95
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8108",
+      "purchaseOrderNumber": "PO-2026-1108",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-08-19",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-18",
+      "subtotalUsd": 34037.17,
+      "taxUsd": 2808.07,
+      "totalAmountUsd": 36845.24,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 17,
+          "unitRateUsd": 851.5,
+          "amountUsd": 14475.5
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 631.28,
+          "amountUsd": 9469.2
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 3,
+          "unitRateUsd": 2496.15,
+          "amountUsd": 7488.45
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 2,
+          "unitRateUsd": 1302.01,
+          "amountUsd": 2604.02
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8109",
+      "purchaseOrderNumber": "PO-2026-1109",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-08-21",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-20",
+      "subtotalUsd": 39579.32,
+      "taxUsd": 3265.29,
+      "totalAmountUsd": 42844.61,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 13,
+          "unitRateUsd": 2050.78,
+          "amountUsd": 26660.14
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 20,
+          "unitRateUsd": 393.5,
+          "amountUsd": 7870.0
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 1683.06,
+          "amountUsd": 5049.18
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8110",
+      "purchaseOrderNumber": "PO-2026-1110",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-08-23",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-22",
+      "subtotalUsd": 24929.74,
+      "taxUsd": 2056.7,
+      "totalAmountUsd": 26986.44,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 11,
+          "unitRateUsd": 528.98,
+          "amountUsd": 5818.78
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 12,
+          "unitRateUsd": 1592.58,
+          "amountUsd": 19110.96
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8111",
+      "purchaseOrderNumber": "PO-2026-1111",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-08-25",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-24",
+      "subtotalUsd": 93741.17,
+      "taxUsd": 7733.65,
+      "totalAmountUsd": 101474.82,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 11,
+          "unitRateUsd": 3931.31,
+          "amountUsd": 43244.41
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 3,
+          "unitRateUsd": 3154.02,
+          "amountUsd": 9462.06
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 17,
+          "unitRateUsd": 1832.5,
+          "amountUsd": 31152.5
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 10,
+          "unitRateUsd": 988.22,
+          "amountUsd": 9882.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8112",
+      "purchaseOrderNumber": "PO-2026-1112",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-08-27",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-10-11",
+      "subtotalUsd": 66031.79,
+      "taxUsd": 5447.62,
+      "totalAmountUsd": 71479.41,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 508.82,
+          "amountUsd": 2544.1
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 17,
+          "unitRateUsd": 3734.57,
+          "amountUsd": 63487.69
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8113",
+      "purchaseOrderNumber": "PO-2026-1113",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-08-29",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-10-28",
+      "subtotalUsd": 96198.16,
+      "taxUsd": 7936.35,
+      "totalAmountUsd": 104134.51,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 5,
+          "unitRateUsd": 904.45,
+          "amountUsd": 4522.25
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 6,
+          "unitRateUsd": 3503.5,
+          "amountUsd": 21021.0
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #2",
+          "quantity": 14,
+          "unitRateUsd": 1843.99,
+          "amountUsd": 25815.86
+        },
+        {
+          "lineNumber": 4,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 15,
+          "unitRateUsd": 2989.27,
+          "amountUsd": 44839.05
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8114",
+      "purchaseOrderNumber": "PO-2026-1114",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-08-31",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-09-30",
+      "subtotalUsd": 74101.71,
+      "taxUsd": 6113.39,
+      "totalAmountUsd": 80215.1,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 12,
+          "unitRateUsd": 3304.13,
+          "amountUsd": 39649.56
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 2296.81,
+          "amountUsd": 34452.15
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8115",
+      "purchaseOrderNumber": "PO-2026-1115",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-09-02",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-11-01",
+      "subtotalUsd": 36277.08,
+      "taxUsd": 2992.86,
+      "totalAmountUsd": 39269.94,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 9,
+          "unitRateUsd": 392.64,
+          "amountUsd": 3533.76
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 12,
+          "unitRateUsd": 2728.61,
+          "amountUsd": 32743.32
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8116",
+      "purchaseOrderNumber": "PO-2026-1116",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-09-04",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-04",
+      "subtotalUsd": 40225.82,
+      "taxUsd": 3318.63,
+      "totalAmountUsd": 43544.45,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 9,
+          "unitRateUsd": 2239.33,
+          "amountUsd": 20153.97
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 4014.37,
+          "amountUsd": 20071.85
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8117",
+      "purchaseOrderNumber": "PO-2026-1117",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-09-06",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-09-21",
+      "subtotalUsd": 5566.96,
+      "taxUsd": 459.27,
+      "totalAmountUsd": 6026.23,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 14,
+          "unitRateUsd": 397.64,
+          "amountUsd": 5566.96
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8118",
+      "purchaseOrderNumber": "PO-2026-1118",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-09-08",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-08",
+      "subtotalUsd": 43761.0,
+      "taxUsd": 3610.28,
+      "totalAmountUsd": 47371.28,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #1",
+          "quantity": 1,
+          "unitRateUsd": 1631.88,
+          "amountUsd": 1631.88
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 11,
+          "unitRateUsd": 3829.92,
+          "amountUsd": 42129.12
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8119",
+      "purchaseOrderNumber": "PO-2026-1119",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-09-10",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-11-09",
+      "subtotalUsd": 122233.56,
+      "taxUsd": 10084.27,
+      "totalAmountUsd": 132317.83,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 20,
+          "unitRateUsd": 174.42,
+          "amountUsd": 3488.4
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #2",
+          "quantity": 1,
+          "unitRateUsd": 1340.05,
+          "amountUsd": 1340.05
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 18,
+          "unitRateUsd": 4522.05,
+          "amountUsd": 81396.9
+        },
+        {
+          "lineNumber": 4,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 17,
+          "unitRateUsd": 2118.13,
+          "amountUsd": 36008.21
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8120",
+      "purchaseOrderNumber": "PO-2026-1120",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-09-12",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-12",
+      "subtotalUsd": 161776.13,
+      "taxUsd": 13346.53,
+      "totalAmountUsd": 175122.66,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 20,
+          "unitRateUsd": 2275.58,
+          "amountUsd": 45511.6
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 16,
+          "unitRateUsd": 2924.84,
+          "amountUsd": 46797.44
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 17,
+          "unitRateUsd": 2823.97,
+          "amountUsd": 48007.49
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 10,
+          "unitRateUsd": 2145.96,
+          "amountUsd": 21459.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8121",
+      "purchaseOrderNumber": "PO-2026-1121",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-09-14",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-11-13",
+      "subtotalUsd": 82867.83,
+      "taxUsd": 6836.6,
+      "totalAmountUsd": 89704.43,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 4583.33,
+          "amountUsd": 13749.99
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 17,
+          "unitRateUsd": 3806.82,
+          "amountUsd": 64715.94
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 18,
+          "unitRateUsd": 244.55,
+          "amountUsd": 4401.9
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8122",
+      "purchaseOrderNumber": "PO-2026-1122",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-09-16",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-16",
+      "subtotalUsd": 45799.44,
+      "taxUsd": 3778.45,
+      "totalAmountUsd": 49577.89,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 3816.62,
+          "amountUsd": 45799.44
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8123",
+      "purchaseOrderNumber": "PO-2026-1123",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-09-18",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-18",
+      "subtotalUsd": 32267.52,
+      "taxUsd": 2662.07,
+      "totalAmountUsd": 34929.59,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 12,
+          "unitRateUsd": 2688.96,
+          "amountUsd": 32267.52
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8124",
+      "purchaseOrderNumber": "PO-2026-1124",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-09-20",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-10-05",
+      "subtotalUsd": 13467.85,
+      "taxUsd": 1111.1,
+      "totalAmountUsd": 14578.95,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 3,
+          "unitRateUsd": 3479.61,
+          "amountUsd": 10438.83
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #1",
+          "quantity": 2,
+          "unitRateUsd": 1514.51,
+          "amountUsd": 3029.02
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8125",
+      "purchaseOrderNumber": "PO-2026-1125",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-09-22",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-22",
+      "subtotalUsd": 128317.12,
+      "taxUsd": 10586.16,
+      "totalAmountUsd": 138903.28,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 18,
+          "unitRateUsd": 2351.31,
+          "amountUsd": 42323.58
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 7,
+          "unitRateUsd": 1480.42,
+          "amountUsd": 10362.94
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 11,
+          "unitRateUsd": 1420.46,
+          "amountUsd": 15625.06
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 14,
+          "unitRateUsd": 4286.11,
+          "amountUsd": 60005.54
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8126",
+      "purchaseOrderNumber": "PO-2026-1126",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-09-24",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-24",
+      "subtotalUsd": 98353.76,
+      "taxUsd": 8114.19,
+      "totalAmountUsd": 106467.95,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 16,
+          "unitRateUsd": 1858.16,
+          "amountUsd": 29730.56
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 9,
+          "unitRateUsd": 3875.34,
+          "amountUsd": 34878.06
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 3,
+          "unitRateUsd": 2152.32,
+          "amountUsd": 6456.96
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 18,
+          "unitRateUsd": 1516.01,
+          "amountUsd": 27288.18
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8127",
+      "purchaseOrderNumber": "PO-2026-1127",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-09-26",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-26",
+      "subtotalUsd": 122174.59,
+      "taxUsd": 10079.4,
+      "totalAmountUsd": 132253.99,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 6,
+          "unitRateUsd": 3357.41,
+          "amountUsd": 20144.46
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 346.95,
+          "amountUsd": 5204.25
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 20,
+          "unitRateUsd": 4791.4,
+          "amountUsd": 95828.0
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 2,
+          "unitRateUsd": 498.94,
+          "amountUsd": 997.88
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8128",
+      "purchaseOrderNumber": "PO-2026-1128",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-09-28",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-28",
+      "subtotalUsd": 51967.64,
+      "taxUsd": 4287.33,
+      "totalAmountUsd": 56254.97,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #2",
+          "quantity": 2,
+          "unitRateUsd": 736.97,
+          "amountUsd": 1473.94
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 12,
+          "unitRateUsd": 1834.0,
+          "amountUsd": 22008.0
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 2,
+          "unitRateUsd": 2963.69,
+          "amountUsd": 5927.38
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 12,
+          "unitRateUsd": 1879.86,
+          "amountUsd": 22558.32
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8129",
+      "purchaseOrderNumber": "PO-2026-1129",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-09-30",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-10-30",
+      "subtotalUsd": 64311.28,
+      "taxUsd": 5305.68,
+      "totalAmountUsd": 69616.96,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 4616.42,
+          "amountUsd": 36931.36
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 6,
+          "unitRateUsd": 2470.55,
+          "amountUsd": 14823.3
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 18,
+          "unitRateUsd": 697.59,
+          "amountUsd": 12556.62
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8130",
+      "purchaseOrderNumber": "PO-2026-1130",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-10-02",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-01",
+      "subtotalUsd": 17417.31,
+      "taxUsd": 1436.93,
+      "totalAmountUsd": 18854.24,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 4,
+          "unitRateUsd": 781.14,
+          "amountUsd": 3124.56
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 15,
+          "unitRateUsd": 952.85,
+          "amountUsd": 14292.75
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8131",
+      "purchaseOrderNumber": "PO-2026-1131",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-10-04",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-03",
+      "subtotalUsd": 98108.59,
+      "taxUsd": 8093.96,
+      "totalAmountUsd": 106202.55,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 10,
+          "unitRateUsd": 4108.83,
+          "amountUsd": 41088.3
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 12,
+          "unitRateUsd": 2515.71,
+          "amountUsd": 30188.52
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 7,
+          "unitRateUsd": 3833.11,
+          "amountUsd": 26831.77
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8132",
+      "purchaseOrderNumber": "PO-2026-1132",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-10-06",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-05",
+      "subtotalUsd": 78047.85,
+      "taxUsd": 6438.95,
+      "totalAmountUsd": 84486.8,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 15,
+          "unitRateUsd": 3887.03,
+          "amountUsd": 58305.45
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 5,
+          "unitRateUsd": 2995.56,
+          "amountUsd": 14977.8
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 3,
+          "unitRateUsd": 1588.2,
+          "amountUsd": 4764.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8133",
+      "purchaseOrderNumber": "PO-2026-1133",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-10-08",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-07",
+      "subtotalUsd": 34614.73,
+      "taxUsd": 2855.72,
+      "totalAmountUsd": 37470.45,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 3,
+          "unitRateUsd": 2242.38,
+          "amountUsd": 6727.14
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 12,
+          "unitRateUsd": 746.76,
+          "amountUsd": 8961.12
+        },
+        {
+          "lineNumber": 3,
+          "description": "Observability & APM Provisioning Tier #2",
+          "quantity": 19,
+          "unitRateUsd": 996.13,
+          "amountUsd": 18926.47
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8134",
+      "purchaseOrderNumber": "PO-2026-1134",
+      "vendorName": "Datadog Systems Inc.",
+      "spendCategory": "Observability & APM",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-10-10",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-09",
+      "subtotalUsd": 23228.68,
+      "taxUsd": 1916.37,
+      "totalAmountUsd": 25145.05,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Observability & APM Provisioning Tier #3",
+          "quantity": 10,
+          "unitRateUsd": 915.66,
+          "amountUsd": 9156.6
+        },
+        {
+          "lineNumber": 2,
+          "description": "Observability & APM Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 1759.01,
+          "amountUsd": 14072.08
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8135",
+      "purchaseOrderNumber": "PO-2026-1135",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-10-12",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-11",
+      "subtotalUsd": 111842.6,
+      "taxUsd": 9227.01,
+      "totalAmountUsd": 121069.61,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #5",
+          "quantity": 5,
+          "unitRateUsd": 3056.35,
+          "amountUsd": 15281.75
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 18,
+          "unitRateUsd": 584.44,
+          "amountUsd": 10519.92
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 19,
+          "unitRateUsd": 4528.47,
+          "amountUsd": 86040.93
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8136",
+      "purchaseOrderNumber": "PO-2026-1136",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-10-14",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-13",
+      "subtotalUsd": 9121.48,
+      "taxUsd": 752.52,
+      "totalAmountUsd": 9874.0,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 4560.74,
+          "amountUsd": 9121.48
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8137",
+      "purchaseOrderNumber": "PO-2026-1137",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-10-16",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-15",
+      "subtotalUsd": 68541.44,
+      "taxUsd": 5654.67,
+      "totalAmountUsd": 74196.11,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #5",
+          "quantity": 16,
+          "unitRateUsd": 4283.84,
+          "amountUsd": 68541.44
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8138",
+      "purchaseOrderNumber": "PO-2026-1138",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-10-18",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-11-02",
+      "subtotalUsd": 60253.02,
+      "taxUsd": 4970.87,
+      "totalAmountUsd": 65223.89,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 2258.98,
+          "amountUsd": 22589.8
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 6,
+          "unitRateUsd": 2194.17,
+          "amountUsd": 13165.02
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 15,
+          "unitRateUsd": 1098.71,
+          "amountUsd": 16480.65
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #3",
+          "quantity": 5,
+          "unitRateUsd": 1603.51,
+          "amountUsd": 8017.55
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8139",
+      "purchaseOrderNumber": "PO-2026-1139",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-10-20",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-19",
+      "subtotalUsd": 85043.66,
+      "taxUsd": 7016.1,
+      "totalAmountUsd": 92059.76,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 17,
+          "unitRateUsd": 2761.68,
+          "amountUsd": 46948.56
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 8,
+          "unitRateUsd": 2319.1,
+          "amountUsd": 18552.8
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 15,
+          "unitRateUsd": 1302.82,
+          "amountUsd": 19542.3
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8140",
+      "purchaseOrderNumber": "PO-2026-1140",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-10-22",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-21",
+      "subtotalUsd": 75300.91,
+      "taxUsd": 6212.33,
+      "totalAmountUsd": 81513.24,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #3",
+          "quantity": 11,
+          "unitRateUsd": 4491.94,
+          "amountUsd": 49411.34
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #4",
+          "quantity": 7,
+          "unitRateUsd": 3698.51,
+          "amountUsd": 25889.57
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8141",
+      "purchaseOrderNumber": "PO-2026-1141",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-10-24",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-11-08",
+      "subtotalUsd": 62217.24,
+      "taxUsd": 5132.92,
+      "totalAmountUsd": 67350.16,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 1,
+          "unitRateUsd": 568.73,
+          "amountUsd": 568.73
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 17,
+          "unitRateUsd": 2276.12,
+          "amountUsd": 38694.04
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #1",
+          "quantity": 7,
+          "unitRateUsd": 2862.55,
+          "amountUsd": 20037.85
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 1458.31,
+          "amountUsd": 2916.62
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8142",
+      "purchaseOrderNumber": "PO-2026-1142",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-10-26",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-25",
+      "subtotalUsd": 8615.24,
+      "taxUsd": 710.76,
+      "totalAmountUsd": 9326.0,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 4,
+          "unitRateUsd": 2153.81,
+          "amountUsd": 8615.24
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8143",
+      "purchaseOrderNumber": "PO-2026-1143",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-10-28",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-11-27",
+      "subtotalUsd": 106595.07,
+      "taxUsd": 8794.09,
+      "totalAmountUsd": 115389.16,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 2,
+          "unitRateUsd": 2801.81,
+          "amountUsd": 5603.62
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #1",
+          "quantity": 12,
+          "unitRateUsd": 2722.49,
+          "amountUsd": 32669.88
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 13,
+          "unitRateUsd": 2494.79,
+          "amountUsd": 32432.27
+        },
+        {
+          "lineNumber": 4,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 9,
+          "unitRateUsd": 3987.7,
+          "amountUsd": 35889.3
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8144",
+      "purchaseOrderNumber": "PO-2026-1144",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-10-30",
+      "paymentTerms": "Net 60",
+      "dueDate": "2026-12-29",
+      "subtotalUsd": 153837.6,
+      "taxUsd": 12691.6,
+      "totalAmountUsd": 166529.2,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #3",
+          "quantity": 12,
+          "unitRateUsd": 3846.27,
+          "amountUsd": 46155.24
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #2",
+          "quantity": 18,
+          "unitRateUsd": 4516.11,
+          "amountUsd": 81289.98
+        },
+        {
+          "lineNumber": 3,
+          "description": "Enterprise Hardware Provisioning Tier #4",
+          "quantity": 7,
+          "unitRateUsd": 2951.45,
+          "amountUsd": 20660.15
+        },
+        {
+          "lineNumber": 4,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 17,
+          "unitRateUsd": 337.19,
+          "amountUsd": 5732.23
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8145",
+      "purchaseOrderNumber": "PO-2026-1145",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-11-01",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-11-16",
+      "subtotalUsd": 62290.88,
+      "taxUsd": 5139.0,
+      "totalAmountUsd": 67429.88,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 5,
+          "unitRateUsd": 2969.11,
+          "amountUsd": 14845.55
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 5,
+          "unitRateUsd": 1675.04,
+          "amountUsd": 8375.2
+        },
+        {
+          "lineNumber": 3,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 11,
+          "unitRateUsd": 905.63,
+          "amountUsd": 9961.93
+        },
+        {
+          "lineNumber": 4,
+          "description": "Telecom & SMS APIs Provisioning Tier #5",
+          "quantity": 10,
+          "unitRateUsd": 2910.82,
+          "amountUsd": 29108.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8146",
+      "purchaseOrderNumber": "PO-2026-1146",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-11-03",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-03",
+      "subtotalUsd": 20283.12,
+      "taxUsd": 1673.36,
+      "totalAmountUsd": 21956.48,
+      "threeWayMatchStatus": "QUANTITY_DISCREPANCY_FLAG",
+      "approvalStatus": "MATCH_EXCEPTION_HOLD",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 12,
+          "unitRateUsd": 1690.26,
+          "amountUsd": 20283.12
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8147",
+      "purchaseOrderNumber": "PO-2026-1147",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-11-05",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-05",
+      "subtotalUsd": 185111.55,
+      "taxUsd": 15271.7,
+      "totalAmountUsd": 200383.25,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 9,
+          "unitRateUsd": 4646.88,
+          "amountUsd": 41821.92
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Infrastructure Provisioning Tier #1",
+          "quantity": 19,
+          "unitRateUsd": 1208.08,
+          "amountUsd": 22953.52
+        },
+        {
+          "lineNumber": 3,
+          "description": "Cloud Infrastructure Provisioning Tier #5",
+          "quantity": 19,
+          "unitRateUsd": 2384.09,
+          "amountUsd": 45297.71
+        },
+        {
+          "lineNumber": 4,
+          "description": "Cloud Infrastructure Provisioning Tier #4",
+          "quantity": 20,
+          "unitRateUsd": 3751.92,
+          "amountUsd": 75038.4
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8148",
+      "purchaseOrderNumber": "PO-2026-1148",
+      "vendorName": "Amazon Web Services Inc.",
+      "spendCategory": "Cloud Infrastructure",
+      "costCenter": "CC-SEC-701 (Information Security)",
+      "invoiceDate": "2026-11-07",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-07",
+      "subtotalUsd": 1666.42,
+      "taxUsd": 137.48,
+      "totalAmountUsd": 1803.9,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Infrastructure Provisioning Tier #3",
+          "quantity": 7,
+          "unitRateUsd": 238.06,
+          "amountUsd": 1666.42
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8149",
+      "purchaseOrderNumber": "PO-2026-1149",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-11-09",
+      "paymentTerms": "Net 45",
+      "dueDate": "2026-12-24",
+      "subtotalUsd": 124379.32,
+      "taxUsd": 10261.29,
+      "totalAmountUsd": 134640.61,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #5",
+          "quantity": 2,
+          "unitRateUsd": 3431.85,
+          "amountUsd": 6863.7
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #4",
+          "quantity": 7,
+          "unitRateUsd": 2758.12,
+          "amountUsd": 19306.84
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 17,
+          "unitRateUsd": 1902.24,
+          "amountUsd": 32338.08
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #3",
+          "quantity": 15,
+          "unitRateUsd": 4391.38,
+          "amountUsd": 65870.7
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8150",
+      "purchaseOrderNumber": "PO-2026-1150",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-11-11",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-11-26",
+      "subtotalUsd": 62065.5,
+      "taxUsd": 5120.4,
+      "totalAmountUsd": 67185.9,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 2745.1,
+          "amountUsd": 24705.9
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 10,
+          "unitRateUsd": 3735.96,
+          "amountUsd": 37359.6
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8151",
+      "purchaseOrderNumber": "PO-2026-1151",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-11-13",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-13",
+      "subtotalUsd": 144116.65,
+      "taxUsd": 11889.62,
+      "totalAmountUsd": 156006.27,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #3",
+          "quantity": 18,
+          "unitRateUsd": 4491.71,
+          "amountUsd": 80850.78
+        },
+        {
+          "lineNumber": 2,
+          "description": "Real Estate & Facilities Provisioning Tier #5",
+          "quantity": 10,
+          "unitRateUsd": 716.71,
+          "amountUsd": 7167.1
+        },
+        {
+          "lineNumber": 3,
+          "description": "Real Estate & Facilities Provisioning Tier #4",
+          "quantity": 13,
+          "unitRateUsd": 4315.29,
+          "amountUsd": 56098.77
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8152",
+      "purchaseOrderNumber": "PO-2026-1152",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-11-15",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-15",
+      "subtotalUsd": 65907.71,
+      "taxUsd": 5437.39,
+      "totalAmountUsd": 71345.1,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 3,
+          "unitRateUsd": 1760.59,
+          "amountUsd": 5281.77
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 3625.12,
+          "amountUsd": 32626.08
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #3",
+          "quantity": 7,
+          "unitRateUsd": 3999.98,
+          "amountUsd": 27999.86
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8153",
+      "purchaseOrderNumber": "PO-2026-1153",
+      "vendorName": "Dell Technologies Global",
+      "spendCategory": "Enterprise Hardware",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-11-17",
+      "paymentTerms": "Net 60",
+      "dueDate": "2027-01-16",
+      "subtotalUsd": 28020.0,
+      "taxUsd": 2311.65,
+      "totalAmountUsd": 30331.65,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Enterprise Hardware Provisioning Tier #5",
+          "quantity": 8,
+          "unitRateUsd": 386.06,
+          "amountUsd": 3088.48
+        },
+        {
+          "lineNumber": 2,
+          "description": "Enterprise Hardware Provisioning Tier #1",
+          "quantity": 8,
+          "unitRateUsd": 3116.44,
+          "amountUsd": 24931.52
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8154",
+      "purchaseOrderNumber": "PO-2026-1154",
+      "vendorName": "Twilio Communications",
+      "spendCategory": "Telecom & SMS APIs",
+      "costCenter": "CC-ENG-401 (Engineering)",
+      "invoiceDate": "2026-11-19",
+      "paymentTerms": "Net 15",
+      "dueDate": "2026-12-04",
+      "subtotalUsd": 49238.31,
+      "taxUsd": 4062.16,
+      "totalAmountUsd": 53300.47,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Telecom & SMS APIs Provisioning Tier #2",
+          "quantity": 1,
+          "unitRateUsd": 4635.01,
+          "amountUsd": 4635.01
+        },
+        {
+          "lineNumber": 2,
+          "description": "Telecom & SMS APIs Provisioning Tier #4",
+          "quantity": 14,
+          "unitRateUsd": 3185.95,
+          "amountUsd": 44603.3
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8155",
+      "purchaseOrderNumber": "PO-2026-1155",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-11-21",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-21",
+      "subtotalUsd": 44669.42,
+      "taxUsd": 3685.23,
+      "totalAmountUsd": 48354.65,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 2,
+          "unitRateUsd": 4371.91,
+          "amountUsd": 8743.82
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 19,
+          "unitRateUsd": 1229.82,
+          "amountUsd": 23366.58
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #2",
+          "quantity": 6,
+          "unitRateUsd": 2093.17,
+          "amountUsd": 12559.02
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8156",
+      "purchaseOrderNumber": "PO-2026-1156",
+      "vendorName": "Snowflake Computing",
+      "spendCategory": "Cloud Data Warehousing",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-11-23",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-23",
+      "subtotalUsd": 70178.8,
+      "taxUsd": 5789.75,
+      "totalAmountUsd": 75968.55,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "UNDER_AUDIT_REVIEW",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 4226.86,
+          "amountUsd": 42268.6
+        },
+        {
+          "lineNumber": 2,
+          "description": "Cloud Data Warehousing Provisioning Tier #1",
+          "quantity": 10,
+          "unitRateUsd": 2791.02,
+          "amountUsd": 27910.2
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8157",
+      "purchaseOrderNumber": "PO-2026-1157",
+      "vendorName": "Gartner Advisory Services",
+      "spendCategory": "Consulting & Research",
+      "costCenter": "CC-OPS-101 (Operations)",
+      "invoiceDate": "2026-11-25",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-25",
+      "subtotalUsd": 71341.2,
+      "taxUsd": 5885.65,
+      "totalAmountUsd": 77226.85,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "APPROVED_PENDING_DISBURSEMENT",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 5,
+          "unitRateUsd": 4107.43,
+          "amountUsd": 20537.15
+        },
+        {
+          "lineNumber": 2,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 1046.57,
+          "amountUsd": 9419.13
+        },
+        {
+          "lineNumber": 3,
+          "description": "Consulting & Research Provisioning Tier #4",
+          "quantity": 11,
+          "unitRateUsd": 905.6,
+          "amountUsd": 9961.6
+        },
+        {
+          "lineNumber": 4,
+          "description": "Consulting & Research Provisioning Tier #1",
+          "quantity": 9,
+          "unitRateUsd": 3491.48,
+          "amountUsd": 31423.32
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8158",
+      "purchaseOrderNumber": "PO-2026-1158",
+      "vendorName": "Salesforce CRM Global",
+      "spendCategory": "SaaS & Enterprise Tools",
+      "costCenter": "CC-IT-201 (IT Infrastructure)",
+      "invoiceDate": "2026-11-27",
+      "paymentTerms": "Net 45",
+      "dueDate": "2027-01-11",
+      "subtotalUsd": 91264.81,
+      "taxUsd": 7529.35,
+      "totalAmountUsd": 98794.16,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #1",
+          "quantity": 14,
+          "unitRateUsd": 2546.06,
+          "amountUsd": 35644.84
+        },
+        {
+          "lineNumber": 2,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 13,
+          "unitRateUsd": 3262.04,
+          "amountUsd": 42406.52
+        },
+        {
+          "lineNumber": 3,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 5,
+          "unitRateUsd": 2370.16,
+          "amountUsd": 11850.8
+        },
+        {
+          "lineNumber": 4,
+          "description": "SaaS & Enterprise Tools Provisioning Tier #2",
+          "quantity": 1,
+          "unitRateUsd": 1362.65,
+          "amountUsd": 1362.65
+        }
+      ]
+    },
+    {
+      "invoiceId": "INV-PROCUR-8159",
+      "purchaseOrderNumber": "PO-2026-1159",
+      "vendorName": "WeWork Global Workspaces",
+      "spendCategory": "Real Estate & Facilities",
+      "costCenter": "CC-SALES-501 (Global Sales)",
+      "invoiceDate": "2026-11-29",
+      "paymentTerms": "Net 30",
+      "dueDate": "2026-12-29",
+      "subtotalUsd": 28706.67,
+      "taxUsd": 2368.3,
+      "totalAmountUsd": 31074.97,
+      "threeWayMatchStatus": "VERIFIED",
+      "approvalStatus": "PAID",
+      "lineItems": [
+        {
+          "lineNumber": 1,
+          "description": "Real Estate & Facilities Provisioning Tier #2",
+          "quantity": 9,
+          "unitRateUsd": 3189.63,
+          "amountUsd": 28706.67
+        }
+      ]
+    }
+  ]
+}
